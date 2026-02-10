@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@300;400;500;700;900&display=swap');
+
+@theme {
+  /* Fonts */
+  --font-ramos: 'Montserrat', 'Poppins', sans-serif;
+  --font-edu: 'Inter', system-ui, sans-serif;
+
+  /* --- RAMOS ANALYTICS COLORS (Landing) --- */
+  --color-ramos-black: #000000;
+  --color-ramos-white: #FFFFFF;
+  --color-ramos-accent-red: #FF3D00;
+  --color-ramos-accent-yellow: #FFD600;
+  --color-ramos-accent-green: #00C853;
+  --color-ramos-neutral-light: #F5F5F5;
+  --color-ramos-neutral-medium: #E0E0E0;
+  --color-ramos-neutral-text: #9E9E9E;
+
+  /* --- EDUPLEX COLORS (Dashboard) --- */
+  --color-edu-brand: #A8E063;
+  --color-edu-brand-dark: #90C84F;
+  --color-edu-bg-main: #F5F5F7;
+  --color-edu-bg-sidebar: #1F1F2E;
+  --color-edu-bg-card: #FFFFFF;
+  --color-edu-accent-yellow: #FFE89C;
+  --color-edu-accent-peach: #FFD4C4;
+  --color-edu-accent-lavender: #E5D9FF;
+  --color-edu-accent-mint: #D4F4DD;
+  --color-edu-accent-blue: #C4E5FF;
+  --color-edu-text-primary: #1A1A1A;
+  --color-edu-text-secondary: #6B6B6B;
+
+  /* --- ANIMATIONS --- */
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-float-delayed: float 6s ease-in-out 3s infinite;
+  --animate-fade-up: fadeUp 0.8s ease-out forwards;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+/* Custom Utilities */
+.bg-grid-pattern {
+  background-size: 50px 50px;
+  background-image: linear-gradient(to right, #f0f0f0 1px, transparent 1px),
+  linear-gradient(to bottom, #f0f0f0 1px, transparent 1px);
+  mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+}
+
+/* Base Resets */
+body {
+  margin: 0;
+  padding: 0;
+}
